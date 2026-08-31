@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GreenNest | Premium Gardening Supplies Store</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" href="images/logo.png" type="image/png">
     <meta name="description"
         content="GreenNest is your premium destination for modern flower pots, indoor plants, and gardening supplies.">
 
@@ -24,7 +24,7 @@
         /* Specific page styles can go here if needed */
         .hero-section {
             height: 100vh;
-            background: linear-gradient(rgba(44, 94, 59, 0.4), rgba(44, 94, 59, 0.7)), url('images/hero_bg.png') center/cover no-repeat;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('images/hero_bg.png') center/cover no-repeat;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -34,10 +34,11 @@
         }
 
         .hero-content h1 {
-            font-size: 4rem;
+            font-size: clamp(2.5rem, 8vw, 4rem);
             color: #fff;
             margin-bottom: 20px;
             text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
         }
 
         .hero-content p {
@@ -59,7 +60,26 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: rgba(255, 255, 255, 0.85);
+            background: rgba(44, 94, 59, 0.85); /* Dark green overlay */
+            z-index: 1;
+        }
+
+        .collection-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .promo-badge {
+            bottom: -30px;
+            left: -30px;
+            width: 250px;
+        }
+        @media (max-width: 768px) {
+            .promo-badge {
+                left: 10px;
+                bottom: -20px;
+                width: 220px;
+            }
         }
 
         [data-theme="dark"] .collection-section::before {
@@ -92,7 +112,7 @@
         <div class="container">
             <nav class="navbar navbar-expand-xl">
                 <a class="navbar-brand" href="index.html">
-                    <i class="bi bi-flower1"></i> GreenNest
+                    <img src="images/logo.png" alt="GreenNest Logo" style="height: 40px;" class="brand-logo-img me-2 align-middle"><span class="brand-text fw-bold fs-4 align-middle">GreenNest</span>
                 </a>
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse"
@@ -348,8 +368,7 @@
                             <img loading="lazy"
                                 src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?q=80&w=800&auto=format&fit=crop"
                                 alt="Spring Garden" class="img-fluid rounded-4 shadow-lg card-lift">
-                            <div class="glass-panel position-absolute p-4 text-center"
-                                style="bottom: -30px; left: -30px; width: 250px;">
+                            <div class="glass-panel position-absolute p-4 text-center promo-badge">
                                 <h3 class="fs-4 text-forest-green m-0">30% OFF</h3>
                                 <p class="m-0 text-muted">All Spring Planters</p>
                             </div>
@@ -460,7 +479,7 @@
             <div class="row g-5">
                 <div class="col-lg-4 col-md-6">
                     <a class="navbar-brand mb-4" href="index.html">
-                        <i class="bi bi-flower1"></i> GreenNest
+                        <img src="images/logo.png" alt="GreenNest Logo" style="height: 40px;" class="brand-logo-img me-2 align-middle"><span class="brand-text fw-bold fs-4 align-middle">GreenNest</span>
                     </a>
                     <p class="mb-4">Elevating your botanical space with premium quality pots, plants, and modern
                         gardening essentials.</p>
@@ -528,3 +547,5 @@
 </body>
 
 </html>
+
+

@@ -522,7 +522,7 @@ section {
 
 .quick-view-overlay {
   position: absolute;
-  bottom: -50px;
+  bottom: -80px;
   left: 0;
   width: 100%;
   background: rgba(44, 94, 59, 0.85);
@@ -536,6 +536,12 @@ section {
 
 .product-card:hover .quick-view-overlay {
   bottom: 0;
+}
+
+@media (max-width: 991px) {
+  .quick-view-overlay {
+    bottom: 0;
+  }
 }
 
 .quick-view-btn {
@@ -839,3 +845,30 @@ html:not([data-theme="dark"]) footer .form-control-glass {
 [data-theme="dark"] .form-select {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
 }
+
+
+/* Logo Dark Mode Support */
+.brand-text {
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .brand-logo-img {
+    filter: brightness(0) invert(1);
+}
+
+
+
+/* Blog Category Buttons */
+.btn-category {
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    background-color: transparent;
+    transition: all var(--transition-fast);
+}
+
+.btn-category:hover, .btn-category.active {
+    background-color: var(--color-forest-green);
+    color: #fff;
+    border-color: var(--color-forest-green);
+}
+
